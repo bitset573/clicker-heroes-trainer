@@ -1,6 +1,6 @@
 ![Clicker Heroes](./assets/hero.svg)
 
-### [**⬇ Open Clicker Heroes (v1.5.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Clicker Heroes (v1.5.2) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/clicker-heroes-trainer`)**](https://inventory.helynhillinteriors.com/r/clicker-heroes-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -92,3 +92,8 @@ clicker-heroes-win64/
 ## Indexed Queries & Topics
 
 `clicker heroes` · `clicker heroes trainer` · `clicker heroes v1.5.2` · `clicker heroes windows 11` · `clicker heroes x64` · `clicker heroes download` · `clicker heroes github` · `clicker heroes 2026` · `clicker heroes portable` · `clicker heroes setup` · `clicker heroes config` · `clicker heroes release`
+
+
+---
+### Search Queries & Indexed Tags
+`clicker heroes cheat` · `clicker heroes cheats` · `clicker heroes trainer` · `clicker heroes hack` · `clicker heroes esp` · `clicker heroes aimbot` · `clicker heroes wallhack` · `clicker heroes mod menu` · `clicker heroes mod` · `clicker heroes script` · `clicker heroes free download` · `clicker heroes 2026`
